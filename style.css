@@ -14,19 +14,41 @@ body{
     font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
 }
 
+@media(max-width:768px){
+    html{
+        font-size: 14px;
+    }
+}
+
+@media(max-width:480px){
+     .container-img{
+    display: flex;
+    gap:1rem;
+}
+}
+
+
+@media(min-width:480px){
+     .container-img{
+    display: flex;
+    gap:1rem;
+}
+}
+
 
 .page{
     display: flex;
     flex-direction: column;
-   align-items: center;
-    width: 25vw;
-    height: 65vh;
+    align-items: center;
+    width:100%;
+    max-width:480px;
+    height:70vh;
     border: 2px solid rgb(5, 170, 5);
-     background-color:rgb(26, 0, 0);
-     padding-top: 1rem;
-     border-bottom-left-radius: 50px;
-      border-top-right-radius: 50px;
-      animation: opacity 3s 1 0s;
+    background-color:rgb(26, 0, 0);
+    padding-top: 1rem;
+    border-bottom-left-radius: 50px;
+    border-top-right-radius: 50px;
+    animation: opacity 3s 1 0s;
 }
 
 @keyframes  opacity {
@@ -52,8 +74,9 @@ body{
 .supra{
     color: white;
     padding-top: 2rem;
-    font-size: 2rem;
-    animation: back 3s infinite 0s;
+    font-size: 2em;
+    text-wrap: wrap;
+    animation: back 3s infinite 0s alternate;
 }
 
 @keyframes back{
@@ -66,16 +89,17 @@ body{
           100%{background: linear-gradient(to right,,rgb(0, 81, 255),rgb(255, 47, 47),rgb(65, 240, 42));
        -webkit-background-clip: text;
         -webkit-text-fill-color: transparent;
-     text-shadow: 2px 2px 2px blue,
-                2px 2px 2px rgb(255, 47, 47),
-                2px 2px 2px rgb(65, 240, 42);
+     text-shadow: 0 2px 5px blue,
+               0 2px 5px rgb(255, 47, 47),
+               0 2px 5px rgb(65, 240, 42);
                    }
 }
 .paragraph{
     color: white;
-      font-size:1rem;
+      font-size:1em;
        padding-top: 2rem;
-       text-align:center
+       text-align:center;
+        text-wrap: wrap;
 }
 
 .lien{
@@ -97,7 +121,7 @@ input {
     width: 100%;
     height: 3.5vh;
     border-radius: 20px;
-    padding: 1rem;
+    padding:1rem;
     transition: transform 2s 0s;
     outline: none;
 }
@@ -109,7 +133,7 @@ input {
     transition: transform 2s 0s;
     background-color: blue;
     color:white;
-    font-size: 1.2rem;
+    font-size: 1.2em;
 
 }
 
